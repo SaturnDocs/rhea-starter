@@ -14,13 +14,13 @@ Set `name` and `description` in `docs/docs.json` for your product.
 
 The site uses the Rhea design, with the colors and the mark of the Rhea Starter Kit. Set `colors`, `logo`, and `favicon` in `docs/docs.json` for your product. The mark is `docs/public/brand/starter-mark.svg`.
 
-The Phoebe, Tethys, and Mimas designs are also available. To switch, run this command from the repository root:
+The Phoebe, Tethys, Mimas, Dione, and Enceladus designs are also available. To switch, run this command from the repository root:
 
 ```sh
 node designs/apply.mjs phoebe
 ```
 
-`designs/README.md` describes the designs. Each design has a starter kit: [Rhea Starter Kit](https://github.com/SaturnDocs/rhea-starter), [Phoebe Starter Kit](https://github.com/SaturnDocs/phoebe-starter), [Tethys Starter Kit](https://github.com/SaturnDocs/tethys-starter), and [Mimas Starter Kit](https://github.com/SaturnDocs/mimas-starter).
+`designs/README.md` describes the designs. Each design has a starter kit: [Rhea Starter Kit](https://github.com/SaturnDocs/rhea-starter), [Phoebe Starter Kit](https://github.com/SaturnDocs/phoebe-starter), [Tethys Starter Kit](https://github.com/SaturnDocs/tethys-starter), [Mimas Starter Kit](https://github.com/SaturnDocs/mimas-starter), [Dione Starter Kit](https://github.com/SaturnDocs/dione-starter), and [Enceladus Starter Kit](https://github.com/SaturnDocs/enceladus-starter).
 
 ## Create the repository on GitHub
 
